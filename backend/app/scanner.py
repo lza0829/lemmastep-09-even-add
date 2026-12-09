@@ -45,6 +45,10 @@ class ProofWorkspace:
         self._lean = shutil.which("lean")
         self._sealed_snapshot: set[str] | None = None
         self._touch_pack: str | None = None
+        # 小文件文本按 (mtime_ns, size) 缓存：长驻服务多轮扫描避免重复读盘，
+        # 证明文件被收口/回改后 mtime 变化即自动刷新，判定仍以当前磁盘内容为准。
+        self._text_cache: dict[str, tuple[int, int, str]] = {}
+        self._theorem_pat_cache: dict[str, re.Pattern[str]] = {}
 
     def remember_sealed(self, scan: dict[str, Any] | None = None) -> set[str]:
         scan = scan or self.full_scan()
@@ -60,10 +64,26 @@ class ProofWorkspace:
 
     def _read(self, rel: str) -> str:
         p = self.proofs_dir / rel
-        if not p.exists():
-            # also try under Lemmastep
+        try:
+            st = p.stat()
+        except OSError:
             return ""
-        return p.read_text(encoding="utf-8")
+        cached = self._text_cache.get(rel)
+        if cached is not None and cached[0] == st.st_mtime_ns and cached[1] == st.st_size:
+            return cached[2]
+        text = p.read_text(encoding="utf-8")
+        self._text_cache[rel] = (st.st_mtime_ns, st.st_size, text)
+        return text
+
+    def _theorem_pattern(self, anchor: str) -> re.Pattern[str]:
+        pat = self._theorem_pat_cache.get(anchor)
+        if pat is None:
+            pat = re.compile(
+                rf"(theorem|lemma)\s+{re.escape(anchor)}\b[\s\S]*?(?=\n(?:theorem|lemma|end|namespace|inductive|def)\b|\Z)",
+                re.M,
+            )
+            self._theorem_pat_cache[anchor] = pat
+        return pat
 
     def scan_file_gaps(self, text: str) -> list[tuple[str, int]]:
         """Return (kind, line_no) for gap/smuggle."""
@@ -83,12 +103,7 @@ class ProofWorkspace:
 
     def theorem_has_gap(self, text: str, anchor: str) -> bool | None:
         """Find theorem block by anchor; True if gap marker inside until next theorem/end."""
-        # match theorem/def name
-        pat = re.compile(
-            rf"(theorem|lemma)\s+{re.escape(anchor)}\b[\s\S]*?(?=\n(?:theorem|lemma|end|namespace|inductive|def)\b|\Z)",
-            re.M,
-        )
-        m = pat.search(text)
+        m = self._theorem_pattern(anchor).search(text)
         if not m:
             return None
         body = m.group(0)

@@ -241,4 +241,6 @@ def export_summary():
 def time_str() -> str:
     import time
 
-    return time.strftime("%Y-%m-%d %H:%M:%S")
+    # 带毫秒：多轮导出在秒级内连续产生时，时间戳仍须可区分（门 harness 按轮去重）。
+    t = time.time()
+    return time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(t)) + f".{int((t % 1) * 1000):03d}"

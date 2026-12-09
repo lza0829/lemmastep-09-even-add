@@ -1,0 +1,363 @@
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/compat-data/data/corejs3-shipped-proposals.json'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/source-map-js/lib/mapping-list.js'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/scheduler/cjs'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/nanoid/async'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/json5/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/template/lib/formatters.js.map'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/compat-data/data/native-modules.json'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/source-map-js/lib/quick-sort.js'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/template/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/compat-data/data'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/source-map-js/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/baseline-browser-mapping/dist'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@jridgewell/resolve-uri/dist'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@jridgewell/gen-mapping/types'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/template/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/helper-compilation-targets/lib/index.js'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/compat-data/data'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/vite/dist/node'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/source-map-js/lib'
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/browserslist',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/browserslist'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/browserslist'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/electron-to-chromium',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/electron-to-chromium'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/electron-to-chromium'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/picocolors',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/picocolors'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/picocolors'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@rollup/rollup-linux-x64-musl',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@rollup/rollup-linux-x64-musl'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@rollup/rollup-linux-x64-musl'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@types/babel__traverse',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@types/babel__traverse'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@types/babel__traverse'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/browserslist'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/browserslist'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/json5',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/json5/dist'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/json5/dist'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/react',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/react/cjs'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/react/cjs'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/react-refresh',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/react-refresh/cjs'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/react-refresh/cjs'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/escalade',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/escalade/sync'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/escalade/sync'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/scheduler',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/scheduler/umd'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/scheduler/umd'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/postcss',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/postcss/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/postcss/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/helper-validator-option',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/helper-validator-option/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/helper-validator-option/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/helper-compilation-targets',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/helper-compilation-targets/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/helper-compilation-targets/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/helper-module-imports',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/helper-module-imports/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/helper-module-imports/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/generator',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/generator/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/generator/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/helper-module-transforms',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/helper-module-transforms/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/helper-module-transforms/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/helper-globals',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/helper-globals/data'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/helper-globals/data'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@jridgewell/trace-mapping',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@jridgewell/trace-mapping/types'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@jridgewell/trace-mapping/types'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/helper-validator-identifier',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/helper-validator-identifier/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/helper-validator-identifier/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@jridgewell/sourcemap-codec',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@jridgewell/sourcemap-codec/types'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@jridgewell/sourcemap-codec/types'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@jridgewell/gen-mapping',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@jridgewell/gen-mapping/types'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@jridgewell/gen-mapping/types'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/traverse',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/traverse/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/traverse/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@jridgewell/resolve-uri',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@jridgewell/resolve-uri/dist'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@jridgewell/resolve-uri/dist'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/nanoid',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/nanoid'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/nanoid'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/debug',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/debug'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/debug'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/code-frame',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/code-frame'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/code-frame'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/helper-validator-option/lib'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/helper-validator-option/lib'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@jridgewell',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@jridgewell/remapping/types'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@jridgewell/remapping/types'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/core',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/core/lib/config'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/core/lib/config'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@rolldown',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@rolldown/pluginutils/dist'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@rolldown/pluginutils/dist'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@vitejs',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@vitejs/plugin-react/dist'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@vitejs/plugin-react/dist'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/@babel/types',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/@babel/types/lib/asserts'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/@babel/types/lib/asserts'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/vite',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/vite'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/vite'
+npm warn cleanup     }
+npm warn cleanup   ],
+npm warn cleanup   [
+npm warn cleanup     '/workspace/frontend/node_modules/node-releases',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/workspace/frontend/node_modules/node-releases'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/workspace/frontend/node_modules/node-releases'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/react-dom/umd'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/template/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/helper-compilation-targets/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/helper-module-imports/lib/index.js'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/generator/lib/generators/base.js.map'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/compat-data/data'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/core/lib/config'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/source-map-js/source-map.js'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@jridgewell/remapping/types/build-source-map-tree.d.cts.map'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/helper-module-transforms/lib/index.js.map'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@vitejs/plugin-react/dist/index.d.ts'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/generator/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/source-map-js/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/template/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/workspace/frontend/node_modules/@babel/helper-compilation-targets/lib'
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, open '/workspace/frontend/node_modules/@babel/compat-data/native-modules.js'
+npm error code EACCES
+npm error syscall mkdir
+npm error path /home/node/.npm/_cacache
+npm error errno -13
+npm error
+npm error Your cache folder contains root-owned files, due to a bug in previous versions of npm which has since been addressed.
+npm error
+npm error To permanently fix this problem, please run:
+npm error   sudo chown -R 1000:1000 "/home/node/.npm"
+npm error Log files were not written due to an error writing to the directory: /home/node/.npm/_logs
+npm error You can rerun the command with `--loglevel=verbose` to see the logs in your terminal

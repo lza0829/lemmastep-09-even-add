@@ -105,7 +105,7 @@ ENTRIES: list[dict[str, Any]] = [
         "锚": "even_add_even_gap",
         "标题": "偶加偶卡点",
         "角色": "主条目",
-        "期望收口": False,
+        "期望收口": True,
     },
     {
         "包": "P06",

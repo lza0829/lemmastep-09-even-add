@@ -1,0 +1,16 @@
+{
+  "/src/main.jsx": {
+    "状态": 200,
+    "耗时秒": 2.77,
+    "字节": 1913,
+    "是JS转换结果": true,
+    "头部": "import __vite__cjsImport0_react_jsxDevRuntime from \"/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=538737e6\"; const"
+  },
+  "/src/App.jsx": {
+    "状态": 200,
+    "耗时秒": 1.74,
+    "字节": 106577,
+    "是JS转换结果": true,
+    "头部": "import { createHotContext as __vite__createHotContext } from \"/@vite/client\";import.meta.hot = __vite__createHotContext("
+  }
+}
